@@ -1,10 +1,10 @@
 # Starward Cartographer
 
-![make.fun bounty](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)
-![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/funtoons/space-game-v3-toprank/rank.svg)
-![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/funtoons/space-game-v3-toprank/reward.svg)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/funtoons/space-game-v3-toprank/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/funtoons/space-game-v3-toprank/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
-Bounty: https://make.fun/c/best-space-exploration-game-20261204-1200
+Bounty: https://make.fun/bounty/best-space-exploration-game-20261204-1200
 
 Chart the fourteen worlds of the Lantern Reach. Fly with thrust and drift,
 scan planets for sites, land a rover, collect samples, and spend your budget
